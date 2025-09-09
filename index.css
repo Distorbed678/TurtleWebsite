@@ -1,0 +1,47 @@
+.articletitle {
+  text-align: center;
+  font-size: 1.25vw;
+}
+
+.img-container {
+  text-align: center;
+  width: 100%;
+  overflow: hidden;
+}
+
+.img-wrapper {
+  display: flex;
+  width: max-content;
+  animation: scroll-left 25s linear infinite;
+}
+
+.img-wrapper a {
+  display: inline-block;
+  margin-right: 0rem;
+}
+
+.img-wrapper img {
+  height: 15vw;
+  width: auto;
+  display: block;
+}
+
+@keyframes scroll-left {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.info {
+  text-align: center;
+  font-size: larger
+  
+}
+
+.species {
+  text-align: center;
+}
+
+.specieslist {
+    display: inline-block;
+    text-align: left;
+}
